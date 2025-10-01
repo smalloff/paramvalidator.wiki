@@ -112,7 +112,7 @@ func main() {
 
 <p>ParamValidator includes several built-in plugins for advanced validation:</p>
 
-<h3>Comparison Plugin</h3>
+<h3>Comparison Plugin (>=, <=, >, <)</h3>
 
 <pre><code>pv, err := paramvalidator.NewParamValidator(
     "age=[cmp:>18]&score=[cmp:>=50]&price=[cmp:<1000]",
@@ -120,7 +120,7 @@ func main() {
 )
 </code></pre>
 
-<h3>Length Plugin</h3>
+<h3>Length Plugin (>=, <=, !=, >, <, =)</h3>
 
 <pre><code>pv, err := paramvalidator.NewParamValidator(
     "username=[len:>5]&password=[len:8..20]&token=[len:32]",
@@ -128,7 +128,7 @@ func main() {
 )
 </code></pre>
 
-<h3>Range Plugin</h3>
+<h3>Range Plugin (min-max, min..max, -min..-max)</h3>
 
 <pre><code>pv, err := paramvalidator.NewParamValidator(
     "level=[range:1-10]&percentage=[range:0-100]&temp=[range:-20..40]",
@@ -136,7 +136,7 @@ func main() {
 )
 </code></pre>
 
-<h3>Pattern Plugin</h3>
+<h3>Pattern Plugin (start*, *containts* ,*end)</h3>
 
 <pre><code>pv, err := paramvalidator.NewParamValidator(
     "file=[in:*test*]&email=[in:*@*]&id=[in:*user*]",
