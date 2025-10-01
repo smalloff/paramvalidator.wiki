@@ -1,8 +1,5 @@
 <!DOCTYPE html>
 <html>
-<head>
-<title>ParamValidator Documentation</title>
-</head>
 <body>
 
 <h1>ParamValidator</h1>
@@ -238,7 +235,7 @@ wg.Wait()
 
 <h2>License</h2>
 
-<p>MIT License - see LICENSE file for details.</p>
+<p>MIT License</p>
 
 </body>
-</html><pre><code></code></pre>
+</html>
