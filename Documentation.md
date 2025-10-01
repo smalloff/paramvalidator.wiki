@@ -165,19 +165,21 @@ func (pv *ParamValidator) FilterQueryBytes(urlPath, query, resultBuf []byte) []b
 func (pv *ParamValidator) ValidateQueryBytes(urlPath, query []byte) bool
 </code></pre>
 
-### Other methods
+<h3>Other methods</h3>
+<pre><code>
+// Rule syntax check
+func (pv *paramvalidator.ParamValidator) CheckRules(rulesStr string) error
 
-`// Rule syntax check`
-`func (pv *paramvalidator.ParamValidator) CheckRules(rulesStr string) error`
+// Forceful resource cleanup
+func (pv *paramvalidator.ParamValidator) ClearRules()
 
-`// Forceful resource cleanup`
-`func (pv *paramvalidator.ParamValidator) ClearRules()`
+// Rules parsing
+func (pv *paramvalidator.ParamValidator) ParseRules(rulesStr string) error
 
-`// Rules parsing`
-`func (pv *paramvalidator.ParamValidator) ParseRules(rulesStr string) error`
+// Setting user-defined callback function to handle the key=[?] rule
+func (pv *paramvalidator.ParamValidator) SetCallback(callback paramvalidator.CallbackFunc)
+</code></pre>
 
-`// Setting user-defined callback function to handle the key=[?] rule`
-`func (pv *paramvalidator.ParamValidator) SetCallback(callback paramvalidator.CallbackFunc)`
 
 <h2>Advanced Usage</h2>
 
