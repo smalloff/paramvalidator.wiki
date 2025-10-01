@@ -162,14 +162,16 @@ func (pv *ParamValidator) FilterQuery(urlPath, query string) string
 
 // Zero-allocation byte-based methods
 func (pv *ParamValidator) FilterQueryBytes(urlPath, query, resultBuf []byte) []byte
+
 func (pv *ParamValidator) ValidateQueryBytes(urlPath, query []byte) bool
+
 </code></pre>
 
 <h3>Other methods</h3>
 <pre><code>
+
 // Rule syntax check
 func (pv *paramvalidator.ParamValidator) CheckRules(rulesStr string) error
-
 
 // Forceful resource cleanup
 func (pv *paramvalidator.ParamValidator) ClearRules()
@@ -179,6 +181,7 @@ func (pv *paramvalidator.ParamValidator) ParseRules(rulesStr string) error
 
 // Setting user-defined callback function to handle the key=[?] rule
 func (pv *paramvalidator.ParamValidator) SetCallback(callback paramvalidator.CallbackFunc)
+
 </code></pre>
 
 
