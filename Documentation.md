@@ -95,6 +95,11 @@ func main() {
 
 // Allow any value
 "param=[*]"
+
+// Inversion of the rule
+"param=![]" // Forbid parameters without a value
+"param=![*]" // Keys only
+"param=![5]" // Everything except 5
 </code></pre>
 
 <h3>URL-Specific Rules</h3>
