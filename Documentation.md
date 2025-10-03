@@ -100,6 +100,9 @@ func main() {
 "param=![]" // Forbid parameters without a value
 "param=![*]" // Keys only
 "param=![5]" // Everything except 5
+
+Support ##comments and line breaks
+
 </code></pre>
 
 <h3>URL-Specific Rules</h3>
